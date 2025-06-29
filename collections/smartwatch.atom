@@ -1,0 +1,791 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://us.kospet.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://us.kospet.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://us.kospet.com/collections/smartwatch.atom"/>
+  <title>KOSPET US</title>
+  <updated>2024-12-07T09:34:41-05:00</updated>
+  <author>
+    <name>KOSPET US</name>
+  </author>
+  <entry>
+    <id>https://us.kospet.com/products/9066604953831</id>
+    <published>2024-12-07T09:34:41-05:00</published>
+    <updated>2024-12-07T09:34:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/tank-t3-ultra-2"/>
+    <title>KOSPET TANK T3 ULTRA 2 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-tank-t3-ultra-2-smartwatch-black-with-silicone-straps-31-min.webp?v=1744801804"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            119.99 - 129.99
+            <a href="https://us.kospet.com/products/tank-t3-ultra-2">(4 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-lark-html-role="root">
+<ul class="richTextDocs-unOrderList richTextDocs-unOrderList-disc" data-eleid="17"></ul>
+<ul>
+<li><span class="text-only" data-eleid="19"><span class="text-only">Dual-band &amp; 6 Satellite Positioning Systems</span></span></li>
+<li>15 U.S. MIL-STD-810H Certifications &amp; Passed 28 Reliable Internal Tests</li>
+<li>Full Stainless Steel Body &amp; Corning® Gorilla® Glass Screen</li>
+<li>Barometric Pressure and Altitude Measurements &amp; Built-in Compass</li>
+<li>170+ Sports Modes &amp; Smart Recognition</li>
+<li>5 ATM &amp; IP69K (Dive-proof) Water-resistance</li>
+</ul>
+<ul class="richTextDocs-unOrderList richTextDocs-unOrderList-disc" data-eleid="17"></ul>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>gps</s:tag>
+    <s:tag>kospet magic</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>optimus 2</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>t series</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>ultra</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/9066604953831</id>
+      <title>Black / Silicone Basic</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>T3U2BK</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9066604953831</id>
+      <title>Black / Silicone + Steel Premium</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>T3U2BKSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9066604953831</id>
+      <title>Silver / Silicone Basic</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>T3U2SL</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9066604953831</id>
+      <title>Silver / Silicone + Steel Premium</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>T3U2SLSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8994741092583</id>
+    <published>2024-10-10T09:54:53-04:00</published>
+    <updated>2024-10-10T09:54:53-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-x2-ultra-smartwatch"/>
+    <title>KOSPET TANK X2 ULTRA Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-tank-x2-ultra-smartwatch-black-2-1-min.webp?v=1744854466"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            99.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"> <span>Passed 15 Extreme Military Tests (MIL-STD-810H)</span>
+</li>
+<li>
+<span>Dual Band 6 Satellite Positioning System</span><br>
+</li>
+<li>Built-in Compass &amp; Barometric Altimeter</li>
+<li>Stainless Steel Unibody &amp; 1.64″AMOLED Display</li>
+<li>170+ Sports Modes &amp; SWOLF Swimming Efficiency Test</li>
+<li>5 ATM &amp; IP69K (Dive-Proof) Water-Resistance</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>armband</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>gps</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>ring</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>tank x1</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:tag>x series</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994741092583</id>
+      <title>Black</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>X2UBK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994741092583</id>
+      <title>Silver</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>X2USL</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8994714747111</id>
+    <published>2024-10-10T09:54:49-04:00</published>
+    <updated>2024-10-10T09:54:49-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-x2-smartwatch"/>
+    <title>KOSPET TANK X2 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-x2-smartwatch-black-2-2-min.webp?v=1744876929"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            89.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li><span>Passed 15 Extreme Military Tests (MIL-STD-810H)</span></li>
+<li>Military-Grade Zinc Alloy &amp; 1.64″ AMOLED Display</li>
+<li>170+ Sports Modes &amp; SWOLF Swimming Efficiency Test</li>
+<li>5 ATM &amp; IP69K (Dive-Proof) Water-Resistance</li>
+<li>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"> <span>Up to 12 Days Battery Life</span>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>armband</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>ring</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>tank x1</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:tag>x series</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994714747111</id>
+      <title>Black</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>X2BK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994714747111</id>
+      <title>Silver</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>X2SL</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8994739552487</id>
+    <published>2024-10-10T09:54:43-04:00</published>
+    <updated>2024-10-10T09:54:43-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-s2-smartwatch"/>
+    <title>KOSPET TANK S2 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-tank-s2-smartwatch--pink-3-min.webp?v=1744790859"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            99.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span>The TANK S2 combines 51g featherweight design and 4 trendy colors for skateboarders and city cyclists. 1.32" AMOLED screen delivers crisp stats mid-ride, while 5ATM waterproofing handles rain or pool sessions. Smart activity recognition auto-log skate tricks and bike routes, syncing to your phone via Bluetooth 5.3. Swap bands to match your sneakers – fitness never looked this cool.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>gps</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>s series</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>tank s1</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:tag>women</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994739552487</id>
+      <title>Violet Pink</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>S2PK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994739552487</id>
+      <title>Lily White</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>S2WH</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994739552487</id>
+      <title>Strawflower Black</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>S2BK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8994739552487</id>
+      <title>Iris Green</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>S2GR</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8989638754535</id>
+    <published>2024-08-19T02:13:30-04:00</published>
+    <updated>2024-08-19T02:13:30-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-m-2-smartwatch"/>
+    <title>KOSPET TANK M2 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/M2ZHU.jpg?v=1724048081"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            119.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="wpctankm2">
+<div class="tankm2">
+<div>
+<ul>
+<li><span style="font-size: 0.875rem;">Vibrant Fortress within Every Explorer</span></li>
+<li>U.S.MIL-STD-Certified | Two-colour Liquid Silicone Rubber Mold</li>
+<li>5ATM &amp; IP69K Waterproof | 70 Sports Modes with Smart Recognition</li>
+<li>HIFI Bluetooth Calling with One Switch | 380mAh Pure Cobalt Battery</li>
+</ul>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>kospet rock</s:tag>
+    <s:tag>kospet vision</s:tag>
+    <s:tag>m series</s:tag>
+    <s:tag>m1 pro</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>prime</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989638754535</id>
+      <title>Black</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>M2BK</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989638754535</id>
+      <title>Orange</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>M2OR</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989638754535</id>
+      <title>Red</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>M2RE</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8989637869799</id>
+    <published>2024-08-19T02:11:57-04:00</published>
+    <updated>2024-08-19T02:11:57-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-t-2-smartwatch"/>
+    <title>KOSPET TANK T2 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-tank-t2-smartwatch-black-with-silicone-straps-5-min.webp?v=1744793808"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            149.99 - 169.99
+            <a href="https://us.kospet.com/products/kospet-tank-t-2-smartwatch">(4 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<ul>
+<li data-zone-id="0" data-line-index="0" data-line="true"><span>U.S. MIL-STD-Certified</span></li>
+<li data-zone-id="0" data-line-index="1" data-line="true"><span>Full-metal Unibody Design</span></li>
+<li data-zone-id="0" data-line-index="2" data-line="true"><span>5 ATM &amp; iP69K Waterproof</span></li>
+<li data-zone-id="0" data-line-index="3" data-line="true"><span>70 Sports Modes &amp; Smart Recognition </span></li>
+<li data-zone-id="0" data-line-index="4" data-line="true"><span>HIFI Bluetooth Calling with One Switch</span></li>
+<li data-zone-id="0" data-line-index="5" data-line="true"><span>1.43″Always-on AMOLED Display</span></li>
+</ul>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>kospet magic</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>optimus 2</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>t series</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989637869799</id>
+      <title>Black / Silicone + Steel Premium</title>
+      <s:price currency="USD">169.99</s:price>
+      <s:sku>T2BKSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989637869799</id>
+      <title>Black / Silicone Basic</title>
+      <s:price currency="USD">149.99</s:price>
+      <s:sku>T2BK</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989637869799</id>
+      <title>Silver / Silicone + Steel Premium</title>
+      <s:price currency="USD">169.99</s:price>
+      <s:sku>T2SISS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989637869799</id>
+      <title>Silver / Silicone Basic</title>
+      <s:price currency="USD">149.99</s:price>
+      <s:sku>T2SI</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8988498264295</id>
+    <published>2024-08-17T02:00:02-04:00</published>
+    <updated>2024-08-17T02:00:02-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-t3-smartwatch"/>
+    <title>KOSPET TANK T3 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-tank-3-smartwatch-black-silicone-straps-1.webp?v=1747361222"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            89.99 - 99.99
+            <a href="https://us.kospet.com/products/kospet-tank-t3-smartwatch">(4 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>
+<span>15 U.S. MIL-STD-810H Certifications </span><br><span></span>
+</li>
+<li>
+<span>Supercharged by Dual-core CPU ATS3085L</span><br><span></span>
+</li>
+<li>
+<span>5 ATM &amp; IP69K (Dive-proof) Water-resistance</span><br><span></span>
+</li>
+<li>
+<span>Over 170 Sports Modes &amp; Smart Recognition</span><br><span></span>
+</li>
+<li>
+<span>Ultra Long-lasting 500mAh Battery</span><span></span>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>kospet magic</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>optimus 2</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>t series</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498264295</id>
+      <title>Black / Silicone Basic</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>T3BK</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498264295</id>
+      <title>Black / Silicone + Steel Premium</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>T3BKSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498264295</id>
+      <title>Silver / Silicone Basic</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>T3SL</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498264295</id>
+      <title>Silver / Silicone + Steel Premium</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>T3SLSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8988498231527</id>
+    <published>2024-08-17T01:59:13-04:00</published>
+    <updated>2024-08-17T01:59:13-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-m3-smartwatch"/>
+    <title>KOSPET TANK M3 Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-m3-smartwatch-black-with-silicone-straps-23-min.webp?v=1744879396"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            89.99 - 99.99
+            <a href="https://us.kospet.com/products/kospet-tank-m3-smartwatch">(4 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>
+<span>15 U.S. MIL-STD-810H Certifications </span><br><span></span>
+</li>
+<li>
+<span>Empowered by Dual-core CPU ATS3085L</span><br><span></span>
+</li>
+<li>
+<span>Full-metal Unibody &amp; Corning® Gorilla® Glass Screen</span><br><span></span>
+</li>
+<li>
+<span>1.96″ HD AMOLED with Always-on Display</span><br><span></span>
+</li>
+<li>
+<span>5 ATM &amp; IP69K (Dive-proof) Water-resistance</span><br><span></span>
+</li>
+<li>
+<span>170+ Sports Modes </span><br><span></span>
+</li>
+<li><span>Smart Recognition of 6 Sports Movements</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>kospet rock</s:tag>
+    <s:tag>kospet vision</s:tag>
+    <s:tag>m series</s:tag>
+    <s:tag>m1 pro</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>prime</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498231527</id>
+      <title>Black / Silicone Basic</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>M3BK</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498231527</id>
+      <title>Black / Silicone + Steel Premium</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>M3BKSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498231527</id>
+      <title>Silver / Silicone Basic</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>M3SL</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988498231527</id>
+      <title>Silver / Silicone + Steel Premium</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>M3SLSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8988433350887</id>
+    <published>2024-08-16T22:33:12-04:00</published>
+    <updated>2024-08-16T22:33:12-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-m3-ultra-smartwatch"/>
+    <title>KOSPET TANK M3 ULTRA Smartwatch</title>
+    <s:type>Smart Watches</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-tank-m3-ultra-smartwatch-black-with-silicone-straps-2-min_b4858d3d-7615-4727-b55d-63952f7dc984.webp?v=1749778044"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Smart Watches<br>
+        <strong>Price: </strong>
+            109.99 - 119.99
+            <a href="https://us.kospet.com/products/kospet-tank-m3-ultra-smartwatch">(4 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>
+<span>Dual-band &amp; 6 Satellite Positioning Systems</span><br><span></span>
+</li>
+<li>
+<span>Stainless Steel Unibody &amp; Corning® Gorilla® Glass Screen</span><br><span></span>
+</li>
+<li>
+<span>15 MIL-STD-810H Certifications &amp; 28 Reliable Internal Tests</span><br><span></span>
+</li>
+<li>
+<span>Built-in Compass &amp; Barometric Altimeter</span><br><span></span>
+</li>
+<li>
+<span>170+ Sports Modes &amp; Smart Recognition   </span><br><span></span>
+</li>
+<li><span>5 ATM &amp; IP69K (Dive-proof) Water-resistance</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>alarm</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>android</s:tag>
+    <s:tag>battery</s:tag>
+    <s:tag>bike</s:tag>
+    <s:tag>blood pressure</s:tag>
+    <s:tag>bluetooth calling</s:tag>
+    <s:tag>ecg</s:tag>
+    <s:tag>golf</s:tag>
+    <s:tag>gps</s:tag>
+    <s:tag>kospet rock</s:tag>
+    <s:tag>kospet vision</s:tag>
+    <s:tag>m series</s:tag>
+    <s:tag>m1 pro</s:tag>
+    <s:tag>mil-std</s:tag>
+    <s:tag>music</s:tag>
+    <s:tag>prime</s:tag>
+    <s:tag>smartwatch</s:tag>
+    <s:tag>Swimming</s:tag>
+    <s:tag>Tank Series</s:tag>
+    <s:tag>ultra</s:tag>
+    <s:tag>waterproof</s:tag>
+    <s:tag>weather</s:tag>
+    <s:tag>whatsapp</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988433350887</id>
+      <title>Black / Silicone Basic</title>
+      <s:price currency="USD">109.99</s:price>
+      <s:sku>M3UBK</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988433350887</id>
+      <title>Black / Silicone + Steel Premium</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>M3UBKSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988433350887</id>
+      <title>Silver / Silicone Basic</title>
+      <s:price currency="USD">109.99</s:price>
+      <s:sku>M3USL</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8988433350887</id>
+      <title>Silver / Silicone + Steel Premium</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku>M3USLSS</s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+</feed>

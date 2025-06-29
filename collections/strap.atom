@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://us.kospet.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://us.kospet.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://us.kospet.com/collections/strap.atom"/>
+  <title>KOSPET US</title>
+  <updated>2025-06-11T00:01:07-04:00</updated>
+  <author>
+    <name>KOSPET US</name>
+  </author>
+  <entry>
+    <id>https://us.kospet.com/products/9210076102887</id>
+    <published>2025-06-11T00:01:07-04:00</published>
+    <updated>2025-06-11T00:01:07-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-22mm-woven-nylon-sport-loop-strap"/>
+    <title>KOSPET 22mm Woven Nylon Sport Loop Strap</title>
+    <s:type>Watch Accessories</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/kospet-22mm-woven-_nylon_sport-loop-strap-black-1.webp?v=1749614278"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Watch Accessories<br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><table>
+<tbody>
+<tr>
+<td style="width: 49.7608%;">
+<p><strong>Supported<br></strong><strong>Products</strong></p>
+</td>
+<td style="width: 49.7608%;">
+<p><meta charset="utf-8"><span data-mce-fragment="1">KOSPET TANK M Series Smartwatch<br></span><span data-mce-fragment="1"><meta charset="utf-8">KOSPET TANK T Series Smartwatch</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Strap Width</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">22mm</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Packing Include</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">Watchband x 1<br>(Smartwatch not included)</td>
+</tr>
+</tbody>
+</table>
+<div>
+<div class="MessageContextMenuTrigger MessageContextMenuTrigger--scene-chat message-section-left message-section-newFileCard" data-element="message-section-left" id="animation-anchor-7447033955083812867">
+<div class="undefined MessageActionPermissionWrapper" data-im-copy-permission-invalid="false" data-im-copy-permission-invalid-toast="">
+<div class="message-content-container">
+<div class="catch-resize-observer-dom message-content">
+<div role="text-message" class="message-text MessageActionPermissionWrapper" data-im-copy-permission-invalid="false" data-im-copy-permission-invalid-toast="">
+<div class="limit-height-container">
+<div class="wrapper">
+<div class="">
+<div dir="auto" class="richTextContainer text-align-left"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Accessories</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>band</s:tag>
+    <s:tag>strap</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/9210076102887</id>
+      <title>Dark Grey / Orange Stripe</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>22MMSL-DG</s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9210076102887</id>
+      <title>Silver Grey / Orange Stripe</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>22MMSL-LG</s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/9069064650983</id>
+    <published>2024-12-11T02:51:17-05:00</published>
+    <updated>2024-12-11T02:51:17-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/22mm-stainless-steel-double-deployant-strap"/>
+    <title>KOSPET 22mm Stainless Steel Double Deployant Strap</title>
+    <s:type>Watch Accessories</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/KOSPET_22mm_Stainless_Steel_Double_Deployant_Strap-black-2-min.webp?v=1745474617"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Watch Accessories<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><table style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Strap Width</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">22mm</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <meta charset="utf-8"> <strong>Strap Length</strong><br>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <meta charset="utf-8">158mm<br>
+</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;"><strong><meta charset="utf-8"> <span>Strap Button</span></strong></td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <span>Double Deployant Clasp</span>
+</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;"><strong><meta charset="utf-8"> Packing Include</strong></td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">Watchband x 1<br>(Smartwatch not included)</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Accessories</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>band</s:tag>
+    <s:tag>strap</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/9069064650983</id>
+      <title>Black / TANK T Series</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>22MMSS-BK-T3</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9069064650983</id>
+      <title>Black / TANK M Series</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>22MMSS-BK-M3</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9069064650983</id>
+      <title>Silver / TANK T Series</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>22MMSS-SL-T3</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/9069064650983</id>
+      <title>Silver / TANK M Series</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>22MMSS-SL-M3</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8989641408743</id>
+    <published>2024-08-19T02:18:39-04:00</published>
+    <updated>2024-08-19T02:18:39-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-m2-t-2-smartwatch-22-mm-camouflage-strap"/>
+    <title>KOSPET 22mm Camouflage Strap</title>
+    <s:type>Watch Accessories</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/1-6_e85907e7-e8d8-4016-a698-721e359dcae8.jpg?v=1724048331"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Watch Accessories<br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><table>
+<tbody>
+<tr>
+<td style="width: 49.7608%;">
+<p><strong>Supported<br></strong><strong>Products</strong></p>
+</td>
+<td style="width: 49.7608%;">
+<p><meta charset="utf-8"><span data-mce-fragment="1">KOSPET TANK M Series Smartwatch<br></span><span data-mce-fragment="1"><meta charset="utf-8">KOSPET TANK T Series Smartwatch</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Strap Width</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">22mm</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Packing Include</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">Watchband x 1<br>(Smartwatch not included)</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Accessories</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>band</s:tag>
+    <s:tag>strap</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989641408743</id>
+      <title>Default Title</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>22MMCS-BK</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8989640130791</id>
+    <published>2024-08-19T02:16:52-04:00</published>
+    <updated>2024-08-19T02:16:52-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-m-2-tank-t-2-smartwatch-22mm-stainless-steel-strap"/>
+    <title>KOSPET 22mm Stainless Steel Folding Clasp Strap</title>
+    <s:type>Watch Accessories</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/20230529150309_3022620b-86fa-465d-acff-28d7d8e1a675.jpg?v=1724048222"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Watch Accessories<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><table>
+<tbody>
+<tr>
+<td style="width: 49.7608%;">
+<p><strong>Supported<br></strong><strong>Products</strong></p>
+</td>
+<td style="width: 49.7608%;">
+<p><meta charset="utf-8"><span data-mce-fragment="1">KOSPET TANK M Series Smartwatch<br></span><span data-mce-fragment="1"><meta charset="utf-8">KOSPET TANK T Series Smartwatch</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Strap Width</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">22mm</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Packing Include</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">Watchband x 1<br>(Smartwatch not included)</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Accessories</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>band</s:tag>
+    <s:tag>strap</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989640130791</id>
+      <title>Silver</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>M2T2-SI</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989640130791</id>
+      <title>Black</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>M2T2-BK</s:sku>
+      <s:grams>150</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://us.kospet.com/products/8989639049447</id>
+    <published>2024-08-19T02:14:47-04:00</published>
+    <updated>2024-08-19T02:14:47-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://us.kospet.com/products/kospet-tank-m-2-tank-t-2-smartwatch-21mm-magnetic-strap"/>
+    <title>KOSPET 22mm Magnetic Strap</title>
+    <s:type>Watch Accessories</s:type>
+    <s:vendor>KOSPET US</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0701/2312/7015/files/KOSPET_22mm_Magnetic_Strap-1.jpg?v=1744625144"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>KOSPET US<br>
+        <strong>Type: </strong>Watch Accessories<br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><table>
+<tbody>
+<tr>
+<td style="width: 49.7608%;">
+<p><strong>Supported<br></strong><strong>Products</strong></p>
+</td>
+<td style="width: 49.7608%;">
+<p><meta charset="utf-8"><span data-mce-fragment="1">KOSPET TANK M Series Smartwatch<br></span><span data-mce-fragment="1"><meta charset="utf-8">KOSPET TANK T Series Smartwatch</span></p>
+</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Strap Width</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">22mm</td>
+</tr>
+<tr>
+<td style="width: 49.7608%;">
+<meta charset="utf-8"> <strong>Packing Include</strong>
+</td>
+<td style="width: 49.7608%;">
+<meta charset="utf-8">Watchband x 1<br>(Smartwatch not included)</td>
+</tr>
+</tbody>
+</table>
+<div>
+<div id="animation-anchor-7447033955083812867" data-element="message-section-left" class="MessageContextMenuTrigger MessageContextMenuTrigger--scene-chat message-section-left message-section-newFileCard" receivepolicystatus="allow" toolbaractionprops="[object Object]">
+<div data-im-copy-permission-invalid-toast="" data-im-copy-permission-invalid="false" class="undefined MessageActionPermissionWrapper">
+<div class="message-content-container">
+<div class="catch-resize-observer-dom message-content">
+<div data-im-copy-permission-invalid-toast="" data-im-copy-permission-invalid="false" class="message-text MessageActionPermissionWrapper" role="text-message">
+<div class="limit-height-container">
+<div>
+<div class="wrapper">
+<div class="">
+<div class="richTextContainer text-align-left" dir="auto"><span data-eleid="3" class="text-only">* Please note that this magnetic straps may affect the GPS function of your smartwatch. (KOSPET TANK M3 Ultra/ KOSPET TANK T3 Ultra 2)</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Accessories</s:tag>
+    <s:tag>all</s:tag>
+    <s:tag>band</s:tag>
+    <s:tag>strap</s:tag>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989639049447</id>
+      <title>Orange &amp; Yellow</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>M2T2-OY</s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://us.kospet.com/products/8989639049447</id>
+      <title>Black &amp; Red</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku>M2T2-HR</s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+  </entry>
+</feed>
