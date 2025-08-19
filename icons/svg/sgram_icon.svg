@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Gradient from royal blue to cyan -->
+    <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A8DFF"/>
+      <stop offset="100%" stop-color="#14C9FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stylised chat-shield shape -->
+  <path d="M256 32C146 32 56 104 56 192c0 50 27 96 73 126l-18 78 90-50c17 4 35 6 55 6 110 0 200-72 200-160S366 32 256 32z" fill="url(#grad)"/>
+
+  <!-- Letter S inside the shape -->
+  <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-size="260" font-family="Montserrat,Arial,Helvetica,sans-serif" font-weight="700" fill="#FFFFFF">S</text>
+
+  <!-- Notification pulse dot -->
+  <circle cx="356" cy="346" r="28" fill="#FFFFFF"/>
+</svg>
